@@ -1,59 +1,59 @@
- Introduction:
+**Introduction:**
  
 Weather Dashboard is a simple and user-friendly web application that allows users to check real-time weather information for any city. 
 
 It uses the OpenWeatherMap API to retrieve and display current weather details dynamically.
 
-Features:
+**Features:**
 
-Search for weather information by city name.
+1. Search for weather information by city name.
 
-Display current temperature in Celsius.
+2. Display current temperature in Celsius.
 
-Show weather conditions and descriptions.
+3. Show weather conditions and descriptions.
 
-Display humidity levels.
+4. Display humidity levels.
 
-Show wind speed.
+5. Show wind speed.
 
-Simple and visually appealing user interface.
+6. Simple and visually appealing user interface.
 
-Display an error message when a city is not found.
+7. Display an error message when a city is not found.
 
-Technologies Used:
+**Technologies Used:**
 
-HTML5 – Structures the web page.
+-HTML5 – Structures the web page.
 
-CSS3 – Provides styling, layout, and visual design.
+-CSS3 – Provides styling, layout, and visual design.
 
-JavaScript – Handles user input and API integration.
+-JavaScript – Handles user input and API integration.
 
-OpenWeatherMap API – Retrieves real-time weather data.
+-OpenWeatherMap API – Retrieves real-time weather data.
 
-Build:
+**Build:**
 
-Clone this repository:
+1. Clone this repository:
 
 git clone https://github.com/Haamdinishabegum/Weather-dashboard
 
-Navigate to the project folder.
+2. Navigate to the project folder.
 
-Get an API key from OpenWeatherMap.
+3. Get an API key from OpenWeatherMap.
 
-Open script.js and configure your API key:
+4. Open script.js and configure your API key:
 
 const apiKey = "bae2edfb51823748af13e5df3cef6ea9";
 
-How to Use:
+**How to Use:**
 
-Open the Weather Dashboard.
+1. Open the Weather Dashboard.
 
-Enter the name of a city in the search box.
+2. Enter the name of a city in the search box.
 
-Click the Get Weather button.
+3. Click the Get Weather button.
 
-View the city's temperature, weather conditions, humidity, and wind speed.
+4. View the city's temperature, weather conditions, humidity, and wind speed.
 
-License:
+**License:**
 
 This project is intended for educational and learning purposes.
